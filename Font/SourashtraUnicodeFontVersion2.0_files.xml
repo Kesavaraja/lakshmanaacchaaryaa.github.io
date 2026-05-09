@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="SourashtraUnicodeFontVersion2.0_archive.torrent" source="metadata">
+    <btih>9ae93b2b1d250b2e0c1d1b9fc1f9ede6674353d8</btih>
+    <mtime>1775387497</mtime>
+    <size>1622</size>
+    <md5>de70c3098867d1671dd73ad6c83c2ee6</md5>
+    <crc32>53b5e22f</crc32>
+    <sha1>e5f81d8190375796e87e44e9ef0417cffa15cc9f</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="SourashtraUnicodeFontVersion2.0_files.xml" source="metadata">
+    <format>Metadata</format>
+    <md5>0dc706b596c3d9e3ac800d79c0ee1f7e</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="SourashtraUnicodeFontVersion2.0_meta.xml" source="metadata">
+    <format>Metadata</format>
+    <mtime>1775387496</mtime>
+    <size>1256</size>
+    <md5>aceae0424d346f957cfb1eabdb3ba172</md5>
+    <crc32>8a16932e</crc32>
+    <sha1>a02fa989b151415ec0a85c5b7a5e746350c670bc</sha1>
+  </file>
+  <file name="sourashtra.otf" source="original">
+    <format>OpenType Font</format>
+    <mtime>1292557087</mtime>
+    <size>82976</size>
+    <md5>d84e7941d3945a66df49d74696f64431</md5>
+    <crc32>5a11100c</crc32>
+    <sha1>825cb702928932639d2f36312fb8102e98e367ab</sha1>
+  </file>
+</files>

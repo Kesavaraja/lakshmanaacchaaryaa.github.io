@@ -1,0 +1,134 @@
+<html>
+<head>
+<title>&#76;&#97;&#107;&#115;&#104;&#109;&#97;&#110;&#97;&#97;&#99;&#99;&#104;&#97;&#97;&#114;&#121;&#97;&#97;&#32;&#45;&#32;&#83;&#111;&#117;&#114;&#97;&#115;&#104;&#116;&#114;&#97;&#32;&#85;&#110;&#105;&#99;&#111;&#100;&#101;&#32;&#67;&#111;&#110;&#118;&#101;&#114;&#116;&#101;&#114;</title>
+<script type="text/javascript" src="js/jsGlobalFunctions.js"></script> 
+<script type="text/javascript">
+<!--
+	function browserCheck()
+	{
+	var browserName=BrowserDetect.browser;
+	setSourashtraFontVariables();
+		if (browserName == "Firefox" && prmFontSureshuInstalled == 'Y' && prmFontSourashtraInstalled == 'Y') 
+		{	
+			takeToMainWindow();
+		}
+	}
+	function takeToMainWindow()
+	{
+		window.location = 'html/Sourashtra_Converter.html';
+	}
+	function closeMe()
+	{
+		window.top.opener = null; window.close();
+	}
+	function drawFontBrowserMsg()
+	{
+		var browserName=BrowserDetect.browser;
+		setSourashtraFontVariables();
+		document.write('<tr cls="MsgHeader">');
+		document.write('<th> Object Name </th>');
+		document.write('<th> Status </th>');
+		document.write('<th> Additional Info </th>');
+		document.write('</tr>');
+		
+		document.write('<tr cls="MsgRow">');
+		document.write('<td > Opened in Firefox Browser </td>');
+		if (browserName == "Firefox" )
+		{	
+			document.write('<td> Yes </td>');
+			document.write('<td> </td>');
+		}
+		else
+		{
+			document.write('<td>No</td>');
+			document.write('<td> <a href="http://www.mozilla.com/en-US/firefox/" target="_blank">Download</a></td>');
+		}		
+		document.write('</tr>');
+		
+		document.write('<tr cls="MsgRow">');
+		document.write('<td> Sourashtra Unicode Font </td>');
+		if (prmFontSourashtraInstalled == 'Y' )
+		{	
+			document.write('<td> Available </td>');
+			document.write('<td> </td>');
+		}
+		else
+		{
+			document.write('<td>No</td>');
+			document.write('<td> <a href="http://www.sourashtra.info/fonts/sourashtra.otf" target="_blank">Download</a></td>');
+		}		
+		document.write('</tr>');
+		
+		document.write('<tr cls="MsgRow">');
+		document.write('<td> Sureshu Font </td>');
+		if (prmFontSureshuInstalled == "Y" )
+		{	
+			document.write('<td> Available </td>');
+			document.write('<td> </td>');
+		}
+		else
+		{
+			document.write('<td>No</td>');
+			document.write('<td> <a href="http://www.sourashtra.info/fonts/SURESHu.ttf" target="_blank">Download</a></td>');
+		}		
+		document.write('</tr>');		
+	}
+//-->
+</script>
+<style type="text/css">
+
+	#infoBox {
+	    position:absolute;
+	    top:25%;
+	    right:25%;
+	    bottom:25%;
+	    left:25%;
+	    }
+TABLE { border-collapse: collapse;background-color: lightblue;height:200px;	outline-style:outset;}
+
+#idMessage
+{
+	text-align: center;
+}
+#idHeading
+{
+	text-align: center;
+	background-color: lightskyblue;
+	font-weight:normal;
+	font-size:150%;
+}
+</style>
+
+</head>
+	<body onLoad="browserCheck()" bgcolor="khaki">
+	<div id="infoBox">
+		<table >
+			<tr class="clsRow" id="idHeading">
+				<td>Lakshmanaacchaaryaa - Sourashtra Unicode Converter</td>
+			</tr>
+			<tr class="clsRow" id="idMessage">
+				<td>
+					<table>
+						<tr>
+							<td colspan="3">The application works as expected in Firefox browser with Sourashtra's Unicode font and Sureshu font. Still, your Browser supports most of the feature of the application. The requirement is summarised in below table</td>
+						</tr>
+						<tr>
+							<td colspan="3" align="center">
+								<table border="1">
+									<script type="text/javascript">
+									<!--
+										drawFontBrowserMsg();/**/
+									-->
+									</script>								
+								</table>
+							</td>
+						</tr>
+						<tr>
+							<td colspan="3" align="center"><BR/><font color="green" size="5"><b><a href="javascript:takeToMainWindow()">Click here</a></b></font> to go to the main window.</td>
+						</tr>
+					</table>				
+			</tr>
+		</table>	
+	</div>
+	</body>
+</html>

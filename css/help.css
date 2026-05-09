@@ -1,0 +1,13 @@
+table
+{
+	border-spacing: 0;
+}
+.question
+{
+	background-color: #CCC66C;
+	font-weight: bold;
+}
+.answer
+{
+	background-color: lightblue; 
+}

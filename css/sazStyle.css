@@ -1,0 +1,235 @@
+body 
+{
+	color: black;
+	background-color:Khaki ;
+	margin: 1.5%;
+	overflow-x: auto;
+	overflow-y: scroll;
+	text-align: center;
+ }
+table
+{
+	border-collapse: collapse;
+	table-layout: auto; 
+	padding:0px;
+}
+tr
+{
+	border-collapse: collapse;
+	width: 100%;
+	padding:0px;
+}
+td
+{
+	border-collapse: collapse;
+	padding:0px;
+}
+#tblEntireDocument
+{
+
+	border-style: outset; 
+	border-color: gray; 
+	border-width: 1px; 
+	width: 100%;
+	text-align: center;
+}
+#trEntireHeading
+{
+	text-align: center;
+	background-color:orange;
+	color: navy;
+	font-size:large;
+	font-weigth: bold;	
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+}
+#tdHelp
+{
+	text-align:right;
+}
+#trScriptControl
+{
+	background-color:gray;
+}
+#tdControl
+{
+	text-align: left;
+}
+#ScriptTypeHeadingLa
+{
+	color: navy;
+	font-weigth: bold;	
+}
+#ScriptTypeHeadingSAZ
+{
+	color: navy;
+	font-weigth: bold;	
+}
+#ScriptTypeHeading3
+{
+	color: navy;	
+}
+.clsTDScriptHeading
+{
+	text-align: center;
+	width: 47.00%;
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+}
+.clsTDScriptHeadingFiller
+{
+	text-align: center;
+	width: 2.00%;
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+}
+.clsTDScriptHeadingBetweenFiller
+{
+	text-align: center;
+	width: 2.00%;
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+}
+.clsTDScriptText
+{
+	text-align: center;
+	width : 47.00%;
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+}
+.clsTDScriptTextFiller
+{
+	text-align: center;
+	width : 2.00%;
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+}
+.clsTDScriptTextBetweenFiller
+{
+	text-align: center;
+	width : 2.00%;
+
+	border-left-style: outset; 
+	border-left-color: gray; 
+	border-left-width: 1px; 
+
+	border-right-style: outset; 
+	border-right-color: gray; 
+	border-right-width: 1px;
+
+	border-bottom-style: outset; 
+	border-bottom-color: gray; 
+	border-bottom-width: 1px;
+
+	border-top-style: outset; 
+	border-top-color: gray; 
+	border-top-width: 1px;
+}
+.clsTextArea
+{
+	width: 100%;
+	height: 450px;
+}
+#ScriptConvertControlImgFromLatin
+{
+	text-align: right;
+}
+#ScriptConvertControlImgFromSourashtra
+{
+	text-align: left;
+}
+#imgConvertFromRoman
+{
+	height:50px;
+	width:75px;
+	text-align: center;
+}
+#imgConvertFromSAZ
+{
+	height:50px;
+	width:75px;
+	text-align: center;
+}
